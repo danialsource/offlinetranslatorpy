@@ -48,54 +48,56 @@ OfflineTranslator/
 ```bash
 git clone https://github.com/YourUsername/OfflineTranslator.git
 cd OfflineTranslator
+```
 2️⃣ Install dependencies:
 
-bash
+```bash
 Copy code
 pip install -r requirements.txt
+```
 Only CustomTkinter is required since translation uses a built-in dictionary.
 
 💻 Usage
 CLI Mode
-bash
+```bash
 Copy code
 python translator.py
 Select 1 for CLI mode
-
+```
 Type English text and get Persian translations instantly
 
 GUI Mode
-bash
+```bash
 Copy code
 python translator.py
 Select 2 for GUI mode
-
+```
 Type your English text in the box
 
 Click Translate → get Persian output
 
-💾 History
-Translations are stored in history.db
+### 💾 History
+ - Translations are stored in history.db
 
-Automatically created on first run
+ - Automatically created on first run
 
-Browse past translations anytime
+ - Browse past translations anytime
 
-📦 Release (Windows EXE)
-Download the EXE ZIP from Releases
+### 📦 Release (Windows EXE)
+ - Download the EXE ZIP from Releases
 
-Extract and run translator.exe
+ - Extract and run translator.exe
 
-Works without Python or any installation
+ - Works without Python or any installation
 
-Recommended: run EXE in a folder where it can create history.db (e.g., Desktop or Documents)
+- Recommended: run EXE in a folder where it can create history.db (e.g., Desktop or Documents)
 
-⚡ Notes
-Translation uses a built-in dictionary, so not all phrases may be supported
+### ⚡ Notes
+ - Translation uses a built-in dictionary, so not all phrases may be supported
 
-Expandable by editing the simple_dict in translator.py
+ - Expandable by editing the simple_dict in translator.py
 
-Fully offline, lightweight, and easy to distribute
+ - Fully offline, lightweight, and easy to distribute
 
-📝 License
+## 📝 License
 MIT License © 2025 Your Name
