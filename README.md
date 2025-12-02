@@ -100,4 +100,4 @@ Click Translate → get Persian output
  - Fully offline, lightweight, and easy to distribute
 
 ## 📝 License
-MIT License © 2025 Your Name
+MIT License © 2025 danialsource
