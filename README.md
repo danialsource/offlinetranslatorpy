@@ -46,8 +46,8 @@ OfflineTranslator/
 1️⃣ Clone the repo:
 
 ```bash
-git clone https://github.com/YourUsername/OfflineTranslator.git
-cd OfflineTranslator
+git clone https://github.com/danialsource/offlineTranslator.git
+cd offlineTranslator
 ```
 2️⃣ Install dependencies:
 
